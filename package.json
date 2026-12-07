@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@apollo/server": "^4.10.2",
-    "@apollo/subgraph": "^2.7.2",
+    "@apollo/subgraph": "^2.9.6",
     "@nestjs/apollo": "^12.1.0",
     "@nestjs/common": "^9.4.3",
     "@nestjs/config": "^3.2.1",
