@@ -58,6 +58,17 @@
     "tsconfig-paths": "4.2.0",
     "typescript": "^5.4.3"
   },
+  "overrides": {
+    "braces": "^3.0.3",
+    "body-parser": "^1.20.3",
+    "express": "^4.22.3",
+    "subscriptions-transport-ws": {
+      "ws": "^7.5.10"
+    },
+    "@nestjs/core": {
+      "path-to-regexp": "^3.3.0"
+    }
+  },
   "jest": {
     "moduleFileExtensions": [
       "js",
